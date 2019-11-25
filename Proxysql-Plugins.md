@@ -4,7 +4,7 @@
 
 > $ vault secrets enable database
 
-## MySQL Plugins
+## MySQL Plugin
 
 > $ vault plugin info database mysql-database-plugin
 
